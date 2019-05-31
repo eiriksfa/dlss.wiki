@@ -7,6 +7,7 @@ AirSim doc links that I use a lot
 * [APIs](https://github.com/microsoft/AirSim/blob/master/docs/apis.md)
 * [Lidar](https://github.com/microsoft/AirSim/blob/master/docs/lidar.md)
 * [Sensors](https://github.com/microsoft/AirSim/blob/master/docs/sensors.md)
+* [Custom Envs](https://microsoft.github.io/AirSim/docs/unreal_custenv/)
 * [Documentation Home](https://microsoft.github.io/AirSim/)
 
 ### Examples
