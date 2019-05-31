@@ -73,7 +73,7 @@ Paper conclusion:
 
 ### ENetDepth
 
-Description: Fast net for RGB-D segmentation tasks (2016)
+Description: Fast net for RGB-D segmentation tasks
 Original name: ENet: A Deep Neural Network Architecture forReal-Time Semantic Segmentation
 The original was made for RGB (?)
 
