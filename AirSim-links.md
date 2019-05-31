@@ -1,3 +1,4 @@
+### Documentation
 AirSim doc links that I use a lot
 
 * [Docs List](https://github.com/microsoft/AirSim/tree/master/docs)
@@ -8,4 +9,10 @@ AirSim doc links that I use a lot
 * [Sensors](https://github.com/microsoft/AirSim/blob/master/docs/sensors.md)
 * [Documentation Home](https://microsoft.github.io/AirSim/)
 
+### Examples
 * [Examples](https://github.com/microsoft/AirSim/tree/master/PythonClient/multirotor)
+
+### Issues
+* [Reprojecting points between views](https://github.com/Microsoft/AirSim/issues/1916)
+* [Getting the projection matrix of camera](https://github.com/unrealcv/unrealcv/issues/14)
+* [Can i get actual distance to the obstacle by the depth image？](https://github.com/microsoft/AirSim/issues/1907)
