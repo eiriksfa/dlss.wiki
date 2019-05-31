@@ -1,7 +1,7 @@
 # Dataset:
 Any relevant dataset, can compare the type of data, dimensions, data processing methods and how it has been collected/with what equipment.
 
-## ScanNet 
+### ScanNet 
 
 Description: Dataset containing 2D (+Depth) and 3D data. Really large (2D RGB-D contains ≈2.5 million frames).
 
@@ -10,19 +10,19 @@ Description: Dataset containing 2D (+Depth) and 3D data. Really large (2D RGB-D 
 * [2D Semantic label benchmark](http://kaldir.vc.in.tum.de/scannet_benchmark/semantic_label_2d)
 * [3D Semantic label benchmark](http://kaldir.vc.in.tum.de/scannet_benchmark/semantic_label_3d)
 
-## Pascal2 / PASCAL Visual Object Classes / VOC
+### Pascal2 / PASCAL Visual Object Classes / VOC
 
 * [Webpage](http://host.robots.ox.ac.uk/pascal/VOC/voc2012/index.html)
 
-## NYU Depth Dataset V2
+### NYU Depth Dataset V2
 
 * [Webpage](https://cs.nyu.edu/~silberman/datasets/nyu_depth_v2.html)
 
-## Stanford 2D-3D-Semantics Dataset
+### Stanford 2D-3D-Semantics Dataset
 
 * [Webpage](http://buildingparser.stanford.edu/dataset.html)
 
-## SUN RGB-D: A RGB-D Scene Understanding Benchmark Suite
+### SUN RGB-D: A RGB-D Scene Understanding Benchmark Suite
 
 * [Webpage](http://rgbd.cs.princeton.edu/)
 
@@ -37,18 +37,18 @@ External files/documents that could be relevant when processing my data
 
 # RGB-D Semantic Segmentation:
 
-## Descriptive webpages:
+### Descriptive webpages:
 
 * http://www.lherranz.org/2018/10/17/rgbd-features/ / https://arxiv.org/pdf/1809.06269.pdf
 
-## Depth-aware CNN for RGB-D Segmentation (2018):
+### Depth-aware CNN for RGB-D Segmentation (2018):
 
 Description: State of the art (?) research on RGB-D, use one of the models as baseline. They have models both for depth images and for HHA encoded depth data.
 
 * [Paper](https://arxiv.org/pdf/1803.06791.pdf) 
 * [GitHub](https://github.com/laughtervv/DepthAwareCNN)
 
-## Learning Rich Features from RGB-D Images forObject Detection and Segmentation (2014):
+### Learning Rich Features from RGB-D Images forObject Detection and Segmentation (2014):
 
 Comment: Introducing (?) RGB-D and HHA for semseg
 
@@ -56,14 +56,14 @@ Comment: Introducing (?) RGB-D and HHA for semseg
 * [Poster](http://saurabhg.web.illinois.edu/pdfs/rcnn-depth-poster.pdf)
 * [GitHub (Matlab)](https://github.com/s-gupta/rcnn-depth)
 
-## Cross Modal Distillation for Supervision Transfer (2015)
+### Cross Modal Distillation for Supervision Transfer (2015)
 
 Comment: 'Paired' networks, 'continuation' from gupta2014learning
 
 * [Paper](https://arxiv.org/pdf/1507.00448.pdf)
 * [GitHub (Python/Matlab, Caffe)](https://github.com/s-gupta/fast-rcnn)
 
-## Depth Not Needed - An Evaluation of RGB-D Feature Encodings for Off-Road Scene Understanding by Convolutional Neural Network (2018):
+### Depth Not Needed - An Evaluation of RGB-D Feature Encodings for Off-Road Scene Understanding by Convolutional Neural Network (2018):
 
 Comment: Discussing the 'efficiency' of depth data (and different types of depth data), 
 Paper conclusion: 
@@ -71,7 +71,7 @@ Paper conclusion:
 
 * [Paper](https://arxiv.org/ftp/arxiv/papers/1801/1801.01235.pdf)
 
-## ENetDepth
+### ENetDepth
 
 Description: Fast net for RGB-D segmentation tasks (2016)
 Original name: ENet: A Deep Neural Network Architecture forReal-Time Semantic Segmentation
@@ -81,7 +81,7 @@ The original was made for RGB (?)
 * [GitHub](https://github.com/montrealrobotics/ENetDepth) (Modernized pytorch reimplementation)
 * [Original GitHub](https://github.com/e-lab/ENet-training)
 
-## AdapNet++ / SSMA
+### AdapNet++ / SSMA
 
 Description: Researchers from the university in Freiburg! New (Jan 2019)
 
@@ -90,7 +90,7 @@ Description: Researchers from the university in Freiburg! New (Jan 2019)
 * [GitHub AdapNet](https://github.com/DeepSceneSeg/AdapNet-pp)
 * [GitHub SSMA](https://github.com/DeepSceneSeg/SSMA)
 
-## FuseNet: Incorporating Depth into Semantic Segmentation via Fusion-Based CNN Architecture (2018)
+### FuseNet: Incorporating Depth into Semantic Segmentation via Fusion-Based CNN Architecture (2018)
 
 RGB-D Semantic segmentation with Fusion-based CNN Architecture
 
@@ -102,7 +102,7 @@ RGB-D Semantic segmentation with Fusion-based CNN Architecture
 
 # RGB - Point Cloud
 
-## Minowski Engine / 4D Spatio-Temporal ConvNets: Minkowski Convolutional Neural Networks
+### Minowski Engine / 4D Spatio-Temporal ConvNets: Minkowski Convolutional Neural Networks
 
 Description: State of the art engine and models for segmentation using rgb point clouds.
 
