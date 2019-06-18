@@ -1,3 +1,4 @@
+# External Links
 ### Terrain Creation
 
 * [Unity Terrain Creation Workflow](https://www.youtube.com/watch?v=wNZVXOJlDms)
@@ -11,3 +12,12 @@
 
 ### Navmesh
 * [Docs](https://arongranberg.com/astar/docs/)
+
+# Steps/Docs
+
+## Navigational System
+
+### Building Colliders
+
+**Vegetation Studio Assets:** 
+![](https://github.com/eiriksfa/dlss/blob/master/docs/images/vegetation_colliders.PNG)
